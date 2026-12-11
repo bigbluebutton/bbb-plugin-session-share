@@ -2,6 +2,5 @@
   "requiredSdkVersion": "^1.0.0-beta.2",
   "name": "BbbPluginSessionShare",
   "version": "0.1.1",
-  "javascriptEntrypointUrl": "BbbPluginSessionShare.js",
-  "localesBaseUrl": "https://cdn.domain.com/pluginabc/"
+  "javascriptEntrypointUrl": "BbbPluginSessionShare.js"
 }
